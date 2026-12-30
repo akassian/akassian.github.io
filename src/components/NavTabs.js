@@ -105,7 +105,7 @@ export default function NavTabs() {
             className={getStyle(value === 5)}
             id="email-tab"
             label="Email"
-            href="https://mail.google.com/mail/?view=cm&fs=1&to=akassian@berkeley.edu"
+            href="https://mail.google.com/mail/?view=cm&fs=1&to=akass97@gmail.com"
             // Link that creates a new gmail composed to my email, hardcoded for now
             // TODO: build this link from my email as a variable of resumeData.js
           />

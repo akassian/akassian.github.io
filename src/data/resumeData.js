@@ -8,11 +8,11 @@ export const resumeData = {
     occupation: "Full Stack Engineer",
     image: "headshot2.png",
     bio:
-      "I find adventure in my work ethic - I love breaking out of my comfort zone and picking up new things!\n I take great pride in reliability, I tend to see things as ongoing - I'm always working to cleanup, improve, promote maintainability, and make things easier for future work. \n\n When I'm not coding, I enjoy games that involve theorycrafting and debatable strategies to keep me learning and keep things fresh.\n I love movies that lean towards sci-fi, horror, or simply break the mold.",
-    email: "akassian@berkeley.edu",
+      "I'm a dedicated frontend leaning engineer that encapsulates developer ownership and cross-functionality.\nI have a customer driven mindset, and it’s important for me to have a feedback loop with either the stakeholders directly or someone that closely represents the user base. I am conscious of measuring the success of features, collaborating closely with design and product, addressing ambiguities, and having priorities aligned in our workflow.\nI find adventure in my ethic. I love breaking out of my comfort zone, picking up new things, and expanding my toolkit. I take great pride in my reliability. I see things as ongoing - I'm always working to clean up, improve, promote maintainability, and make things easier for future work.\nMy ultimate goal is to do work that enables others.\nWhen I'm not coding, I enjoy games that involve theorycrafting and meta-breaking strategies. I find it keeps my mind sharp. I also love working with my hands in my free time - on cars, around the house, and in the yard.\n\"Those who work with their mind rest with their hands.\"",
+    email: "akass97@gmail.com",
     phone: "(510) 589-8412",
     address: {
-      city: "Hayward",
+      city: "San Francisco Bay Area",
       state: "CA",
       zip: "94544",
     },
@@ -41,37 +41,59 @@ export const resumeData = {
         languages: [
           "React",
           "TypeScript",
-          "JavaScript", 
+          "JavaScript",
+          "ClojureScript",
+          "HTML",
           "Sass",
+          "CSS",
           "Python",
+          "Clojure",
           "Java",
           "SQL",
-          "HTML",
-          "CSS",
         ],
       },
       {
         category: "Frameworks",
         languages: [
-          "Module Federation",
+          "React Hooks",
+          "Zustand",
+          "Redux",
+          "React Testing Library",
+          "Jest",
+          "Jasmine",
           "React Native",
           "Expo",
-          "Redux",
-          "jQuery",
-          "Bootstrap",
-          "Material UI",
+          "Module Federation",
+          "Webpack",
           "Node.js",
           "Express.js",
           "Flask",
-          "Jinja",
           "REST",
           "gRPC",
-          "Jest",
-          "Jasmine",
-          "Figma"
+          "Protobuf",
         ],
       },
-      { category: "Databases", languages: ["Cassandra", "MongoDB", "BigQuery", "PostgreSQL", "MySQL", "MongoDB"] },
+      {
+        category: "Databases",
+        languages: ["BigQuery", "MySQL", "PostgreSQL", "Cassandra", "Datomic"],
+      },
+      {
+        category: "Workflows",
+        languages: [
+          "Agile",
+          "Sprints",
+          "Project-based",
+          "CI/CD",
+          "A/B testing",
+          "Git",
+          "Jira",
+          "Figma",
+          "Slack",
+          "Grafana",
+          "DataDog",
+          "Sentry",
+        ],
+      },
     ],
     education: [
       {
@@ -89,9 +111,16 @@ export const resumeData = {
     ],
     work: [
       {
-        company: "JPMorgan Chase & Co",
+        company: "Ladder",
+        title: "Senior Software Engineer | Frontend",
+        years: "04/2025 - Present",
+        description:
+          "React • ClojureScript • TypeScript • Clojure • Datomic",
+      },
+      {
+        company: "JPMorgan Chase & Co.",
         title: "Senior Software Engineer | Full Stack",
-        years: "11/2020 - Present",
+        years: "11/2020 - 11/2024",
         description:
           "React • TypeScript • Module Federation • Sass • Python • Java • gRPC • SQL",
       },
@@ -155,6 +184,15 @@ export const resumeData = {
   },
   projects: {
     projects: [
+      {
+        title: "Ladder Life",
+        description:
+          "Work Team Project • React • ClojureScript • TypeScript • Clojure • Datomic",
+        expandedDescription:
+          "• Streamlined app designed to empower customers to apply for term life insurance in minutes, with just a few health questions and no medical exams for policies up to $3M",
+        image: "ladder.png",
+        url: "https://www.ladderlife.com/",
+      },
       {
         title: "Partner Center",
         description:
