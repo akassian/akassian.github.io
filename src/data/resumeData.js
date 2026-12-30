@@ -194,22 +194,22 @@ export const resumeData = {
         url: "https://www.ladderlife.com/",
       },
       {
-        title: "Partner Center",
+        title: "WePay - Partner Center",
         description:
-          "Work Team Project • React • TypeScript • Jest • Flask • Java • SQL",
+          "Work Team Project • React • TypeScript • Jest • Python • Flask • Java • Spring Boot • SQL",
         expandedDescription:
-          "• A centralized hub to manage partner payment business enabling clients to access timely payment reports and metrics for accurate decision-making",
+          "• Manage partner payment business, enabling clients to access timely payment reports and metrics for accurate decision-making, now integrated with Commerce Center",
         image: "partner-center2.png",
-        url: "https://dev.wepay.com/user-interfaces/explore-partner-center/",
+        url: "https://medium.com/@gklyce/onboard-to-wepays-partner-center-8031c344bf11",
       },
       {
-        title: "Commerce Center",
+        title: "JPMorgan - Commerce Center",
         description:
-          "Work Team Project • React • Module Federation • TypeScript • Jest • Java",
+          "Work Team Project • React • Module Federation • TypeScript • Jest • Java • Spring Boot",
         expandedDescription:
-          "• An in-development equivalent dashboard for clients to manage their business platforms and transaction data",
+          "• Equivalent dashboard for clients to manage their business platforms and transaction data",
         image: "commerce-center.png",
-        url: "https://jpmorgan.com/commerce-center",
+        url: "https://developer.payments.jpmorgan.com/docs/commerce/commerce-center/capabilities/commerce-center/overview",
       },
       {
         title: "Bearcon.net (inactive)",
