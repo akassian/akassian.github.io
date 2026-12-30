@@ -389,6 +389,8 @@ ul#nav li.current a {
 .work {
   margin-bottom: 48px;
   padding-bottom: 24px;
+}
+.work {
   border-bottom: 1px solid #e8e8e8;
 }
 #resume .info {
