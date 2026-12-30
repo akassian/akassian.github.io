@@ -20,14 +20,14 @@ export const resumeData = {
       "https://docs.google.com/document/d/1tz9CDTwpOkvGkl7NDs7h35WoVq1pEgMOanENYMf9bUU/export?format=pdf",
     social: [
       {
-        name: "github",
-        url: "http://github.com/akassian",
-        className: "fa fa-github",
-      },
-      {
         name: "linkedin",
         url: "https://www.linkedin.com/in/andrei-kassiantchouk/",
         className: "fa fa-linkedin",
+      },
+      {
+        name: "github",
+        url: "http://github.com/akassian",
+        className: "fa fa-github",
       },
     ],
   },
