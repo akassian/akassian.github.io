@@ -5,7 +5,7 @@ export const resumeData = {
   main: {
     firstName: "Andrei",
     lastName: "Kassiantchouk",
-    occupation: "Full Stack Engineer",
+    occupation: "Frontend / Full Stack Engineer",
     image: "headshot2.png",
     bio:
       "I'm a dedicated frontend leaning engineer that encapsulates developer ownership and cross-functionality.\nI have a customer driven mindset, and it’s important for me to have a feedback loop with either the stakeholders directly or someone that closely represents the user base. I am conscious of measuring the success of features, collaborating closely with design and product, addressing ambiguities, and having priorities aligned in our workflow.\nI find adventure in my ethic. I love breaking out of my comfort zone, picking up new things, and expanding my toolkit. I take great pride in my reliability. I see things as ongoing - I'm always working to clean up, improve, promote maintainability, and make things easier for future work.\nMy ultimate goal is to do work that enables others.\nWhen I'm not coding, I enjoy games that involve theorycrafting and meta-breaking strategies. I find it keeps my mind sharp. I also love working with my hands in my free time - on cars, around the house, and in the yard.\n\"Those who work with their mind rest with their hands.\"",

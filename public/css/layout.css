@@ -107,7 +107,7 @@ body {
   width: 100%;
 }
 .intro .banner-text h1 {
-  font: 90px/1.1em "opensans-bold", sans-serif;
+  font: 60px/1.1em "opensans-bold", sans-serif;
   /* color: #ffbb00; */
   color: goldenrod;
   letter-spacing: -2px;
