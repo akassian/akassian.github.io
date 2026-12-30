@@ -106,7 +106,7 @@ export const resumeData = {
         school: "Rithm School",
         degree: "Full Stack Web Development",
         graduated: "June 2020",
-        description: "Full Stack Program in San Francisco, CA",
+        description: "Bootcamp in San Francisco, CA",
       },
     ],
     work: [
