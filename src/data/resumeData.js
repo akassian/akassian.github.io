@@ -80,6 +80,7 @@ export const resumeData = {
       {
         category: "Workflows",
         languages: [
+          "Claude Code/CLI",
           "Agile",
           "Sprints",
           "Project-based",
